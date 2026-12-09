@@ -31,7 +31,7 @@ Reproduced PlanTF and PLUTO as nuPlan planning baselines and identified mode sel
 
 **Languages:** Python, SQL, Java  
 **ML & RL:** PyTorch, scikit-learn, Hugging Face, Stable-Baselines3, Gymnasium, LangGraph  
-**Methods:** Reinforcement Learning (PPO), Imitation Learning, LoRA Fine-tuning, Survival Analysis, Causal Inference, SHAP, A/B Testing  
+**Methods:** Reinforcement Learning, Imitation Learning, LoRA Fine-tuning, Survival Analysis, Causal Inference, SHAP, A/B Testing  
 **Data & Tools:** NumPy, pandas, Hive, nuPlan, Git, LaTeX, Streamlit, Power BI, Tableau
 
 ## Projects
