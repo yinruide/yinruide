@@ -7,8 +7,8 @@ I'm interested in making learned decision-making more reliable by explicitly mod
 ## Research
 
 **When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction**  
-*First author · Independent research, advised by Prof. Chen Wang · Manuscript in preparation*  
-[Paper](https://github.com/yinruide/explicit-verifier-verdicts/blob/main/paper/explicit_verifier_verdicts.pdf) · [Code](https://github.com/yinruide/explicit-verifier-verdicts) · [Data](https://github.com/yinruide/explicit-verifier-verdicts/releases/tag/v1.0)  
+*First author · Independent research, advised by Prof. Chen Wang · arXiv preprint*  
+[arXiv](https://arxiv.org/abs/2612.19424) · [Code](https://github.com/yinruide/explicit-verifier-verdicts) · [Data](https://github.com/yinruide/explicit-verifier-verdicts/releases/tag/v1.0)  
 A controlled study of how the presentation of verifier feedback changes LLM agents' accept/rewrite decisions when the evidence is imperfect. In mathematical reasoning, explicit verdicts reduced false accepts by 6.7 points without increasing false rejects; in text detoxification, verifier feedback cut terminal failure from 70% to 47%.
 
 **WZ-Plan: A Roadway Work-Zone Testbed for Autonomous Vehicle Motion Planning via Reinforcement Learning**  
@@ -20,7 +20,7 @@ A CARLA–SUMO co-simulation testbed for closed-loop RL motion planning across s
 *Co-author · BiLab at NYU's C2SMART Center · Under review at IEEE IV 2027*  
 Reproduced PlanTF and PLUTO as nuPlan planning baselines and identified mode selection as a key bottleneck in PlanTF: selected trajectories had over three times the FDE of the best candidates.
 
-## Professional Experience
+## Experience
 
 - **Data Scientist Intern @ ByteDance** · Beijing · Summer 2026  
   AI-feature analytics for merchant products: LightGBM + SHAP on LLM-derived title features, counterfactual analysis of VLM-extracted image factors, and a KOL brand-selection classifier (+21% F1 over baseline).
@@ -31,7 +31,7 @@ Reproduced PlanTF and PLUTO as nuPlan planning baselines and identified mode sel
 
 **Languages:** Python, SQL, Java  
 **ML & RL:** PyTorch, scikit-learn, Hugging Face, Stable-Baselines3, Gymnasium, LangGraph  
-**Methods:** Reinforcement Learning, Imitation Learning, LoRA Fine-tuning, Survival Analysis, Causal Inference, SHAP, A/B Testing  
+**Methods:** Reinforcement Learning (PPO), Imitation Learning, LoRA Fine-tuning, Survival Analysis, Causal Inference, SHAP, A/B Testing  
 **Data & Tools:** NumPy, pandas, Hive, nuPlan, Git, LaTeX, Streamlit, Power BI, Tableau
 
 ## Projects
@@ -47,4 +47,4 @@ Reproduced PlanTF and PLUTO as nuPlan planning baselines and identified mode sel
 
 📫 ry2406@nyu.edu · ruideyin147@gmail.com
 
-🔗 [linkedin.com/in/ruideyin](https://www.linkedin.com/in/ruideyin)
+🌐 [ruideyin.me](https://ruideyin.me) · 🔗 [linkedin.com/in/ruideyin](https://www.linkedin.com/in/ruideyin)
